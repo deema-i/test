@@ -13,11 +13,11 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Verify calculator files
         run: |
-          test -f simple-calculator/index.html
-          test -f simple-calculator/style.css
-          test -f simple-calculator/script.js
+          test -f simple-calculator/simple-calculator/index.html
+          test -f simple-calculator/simple-calculator/style.css
+          test -f simple-calculator/simple-calculator/script.js
           echo "Calculator files verified successfully!"
